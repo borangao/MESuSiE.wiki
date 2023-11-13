@@ -1,1 +1,2 @@
 Welcome to the MESuSiE wiki!
+Please feel free to ask any questions related to the use of MESuSiE here. It would be greatly appreciated if you could provide detailed information along with your question. For instance, you can include a screenshot of any error messages you encounter or provide an example of the toy data that led to the error. Additionally, don't hesitate to reach out to me directly via email at [borang@umich.edu](mailto:borang@umich.edu) for further assistance.
